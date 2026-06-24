@@ -1,0 +1,401 @@
+body{
+    text-align:center;
+    background:linear-gradient(pink,skyblue);
+    font-family:Aria
+}
+h1{
+    color:red;
+    margin-top:40px;
+}
+
+h2{
+    color:purple;
+}
+
+#slide{
+    width:300px;
+    border-radius:20px;
+    box-shadow:0 0 20px black;
+}
+
+button{
+    margin-top:20px;
+    padding:15px;
+    font-size:20px;
+    border:none;
+    border-radius:10px;
+    background:red;
+    color:white;
+    cursor:pointer;
+}
+
+.hearts{
+    font-size:30px;
+    animation: float 5s infinite;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(100px);
+    }
+
+    100%{
+        transform:translateY(-100px);
+    }
+}
+
+#message{
+    font-size:22px;
+    color:darkblue;
+    margin:30px;
+}
+#finalMessage{
+    margin-top: 30px;
+    padding: 20px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 0 15px gray;
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+}
+#countdown{
+    font-size: 30px;
+    color: red;
+    margin-top: 20px;
+    animation: glow 1s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        opacity: 0.5;
+    }
+    to{
+        opacity: 1;
+    }
+}
+#cake {
+    width: 250px;
+    border-radius: 20px;
+    transition: all 0.5s ease;
+
+    box-shadow: 0 0 20px pink,
+                0 0 40px hotpink,
+                0 0 60px deeppink;
+}
+
+#cakeSection {
+    margin-top: 20px;
+}
+
+#cakeMsg {
+    color: green;
+    font-size: 20px;
+}
+.balloons {
+    font-size: 40px;
+    animation: float 3s ease-in-out infinite;
+    margin: 20px;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+#typing {
+    color: purple;
+    font-size: 28px;
+    margin: 20px;
+}
+.left-decoration {
+    position: fixed;
+    left: 20px;
+    top: 30%;
+    font-size: 50px;
+    animation: moveUpDown 3s infinite;
+}
+
+.right-decoration {
+    position: fixed;
+    right: 20px;
+    top: 30%;
+    font-size: 50px;
+    animation: moveUpDown 3s infinite;
+}
+
+@keyframes moveUpDown {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+.heart {
+    position: fixed;
+    top: -50px;
+    font-size: 35px;
+    animation: fall 6s linear infinite;
+    opacity: 0.8;
+    pointer-events: none;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-50px);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(100vh);
+        opacity: 0;
+    }
+}
+h1 {
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px red;
+    }
+
+    to {
+        text-shadow: 0 0 30px gold;
+    }
+}
+.gift-box {
+    font-size: 70px;
+    animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+    0%,100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+.candles {
+    font-size: 30px;
+    margin-bottom: 10px;
+    animation: flicker 0.5s infinite alternate;
+}
+
+@keyframes flicker {
+    from {
+        opacity: 0.7;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+#quote {
+    color: deeppink;
+    font-size: 28px;
+    margin: 20px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        opacity: 0.6;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+#slide {
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+
+    border: 10px solid white;
+    border-radius: 20px;
+
+    box-shadow: 0 0 30px hotpink;
+
+    transition: 0.5s;
+}
+
+#slide:hover {
+    transform: scale(1.05) rotate(2deg);
+}
+.flower {
+    position: fixed;
+    top: -50px;
+    font-size: 30px;
+    animation: flowerFall 8s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes flowerFall {
+    from {
+        transform: translateY(-50px) rotate(0deg);
+    }
+
+    to {
+        transform: translateY(100vh) rotate(360deg);
+    }
+}
+#endingScreen {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(255, 182, 193, 0.95);
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    z-index: 9999;
+
+    color: white;
+}
+
+#endingScreen h1 {
+    font-size: 50px;
+}
+
+#endingScreen h2 {
+    font-size: 30px;
+}
+
+#endingScreen h3 {
+    font-size: 25px;
+}
+.hero-section {
+    padding: 40px;
+    margin: 30px;
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+}
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 20px;
+}
+
+.gallery img {
+    width: 200px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.5s;
+    box-shadow: 0 0 15px pink;
+}
+
+.gallery img:hover {
+    transform: scale(1.1);
+}
+.timeline {
+    background: rgba(255,255,255,0.2);
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 20px;
+    width: 80%;
+    box-shadow: 0 0 20px pink;
+}
+
+.timeline p {
+    font-size: 22px;
+    margin: 15px 0;
+}
+footer {
+    margin-top: 50px;
+    padding: 20px;
+    text-align: center;
+
+    background: rgba(255,255,255,0.2);
+    border-radius: 20px;
+
+    color: white;
+
+    box-shadow: 0 0 20px pink;
+}
+#loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(pink, purple);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999;
+    color: white;
+    font-size: 30px;
+}
+.quote-card {
+    width: 80%;
+    margin: 30px auto;
+    padding: 20px;
+
+    background: rgba(255,255,255,0.2);
+    border-radius: 20px;
+
+    box-shadow: 0 0 20px pink;
+
+    color: white;
+    text-align: center;
+}
+.awards {
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+
+    background: rgba(255,255,255,0.2);
+    border-radius: 20px;
+
+    box-shadow: 0 0 20px gold;
+
+    font-size: 24px;
+    line-height: 2;
+
+    color: white;
+    text-align: center;
+}
+.ending-note {
+    margin-top: 40px;
+    padding: 20px;
+    font-size: 28px;
+}
